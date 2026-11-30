@@ -8,8 +8,9 @@ layout: book-review
 ---
 
 Fantastic book by Carrère, it had me completely absorbed into the very short
-read.<br> It goes on effortlessly, and recounts the meta-narration of the
-writing on a book on the subject of a unexpected murder of a family by its head.
+read.<br>
+It goes on effortlessly, and recounts the meta-narration of the writing on a
+book on the subject of a unexpected murder of a family by its head.
 
 The reader is so drawn into the narration that one feels darkly things and
 thinks darkly thoughts, because often it takes on the point of view of the

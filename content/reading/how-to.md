@@ -7,8 +7,9 @@ draft: false
 layout: book-review
 ---
 
-I am a big fan of [xkcd](https://xkcd.com).<br> I also have it connected in my
-daily digest, that I read, without fail, every morning.
+I am a big fan of [xkcd](https://xkcd.com).<br>
+I also have it connected in my daily digest, that I read, without fail, every
+morning.
 
 When I heard that the author of this **iconic** comic strip had also published a
 couple of books on scientific matters, I had to read them.

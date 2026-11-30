@@ -19,13 +19,13 @@ commute, and I've ran out of interesting podcasts to listen to).
 I've not really liked it, not because it's not a good book, but because I don't
 think that the topic of the book was made to be listened to, rather than read
 and pondered.<br>
-Plus, the version I've got was read by Rovelli himself, and
-let's just say, his wasn't the most perfect diction of all.
+Plus, the version I've got was read by Rovelli himself, and let's just say, his
+wasn't the most perfect diction of all.
 
 In the end, would I suggest it?<br>
-If you are a physics super-fan maybe yes,
-but none of the lessons went very far deep into the "meat" of the topic, it is
-more akin a bird's eye's view of the modern theories (quantum, relativity).
+If you are a physics super-fan maybe yes, but none of the lessons went very far
+deep into the "meat" of the topic, it is more akin a bird's eye's view of the
+modern theories (quantum, relativity).
 
 Worth a shot.
 

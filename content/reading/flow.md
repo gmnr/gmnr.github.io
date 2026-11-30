@@ -10,9 +10,9 @@ layout: book-review
 A good read.
 
 I was fascinated by this book ever since I had read that there was an author
-that tried to systematize access flow state.<br>In fact, the main appeal of the
-book is indeed the guidelines that it offers in allowing everyone into the state
-of flow.
+that tried to systematize access flow state.<br>
+In fact, the main appeal of the book is indeed the guidelines that it offers in
+allowing everyone into the state of flow.
 
 I have probably been at my happiest whilst in flow state but it had appeared as
 a casual event, as if by magic. The books aims at explaining the way everyone

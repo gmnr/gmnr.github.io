@@ -13,8 +13,9 @@ Charlie career's and are almost always spoken in front of the elites of the
 American society of the time.
 
 I found the read not very entertaining, maybe due to the titular character style
-of delivery.<br> It is not exemplar in rhetoric but certainly the speaker is
-very authoritative on the matter.
+of delivery.<br>
+It is not exemplar in rhetoric but certainly the speaker is very authoritative
+on the matter.
 
 The book is inspired by Benjamin Franklin's "Poor Richard Almanack" which aim
 was to impart everyday knowledge. Likewise, Charlie is trying to educate the

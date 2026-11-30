@@ -14,8 +14,9 @@ popular souvenir at the Vatican Museum.
 ![Caesar bust, now in the Vatican Museum](/img/caesar/bust.jpeg "The bust in question")
 
 I always wanted to read a monograph about the most important (?) man for the
-Western Civilization.<br> (I mean, heck, the various European titles all meant
-Caesar: Zar, Kaiser, Cesar; and they all emanate from this one Caesar).
+Western Civilization.<br>
+(I mean, heck, the various European titles all meant Caesar: Zar, Kaiser, Cesar;
+and they all emanate from this one Caesar).
 
 > Eventually, during the Empire, it even became a job description.<br> I'm
 > looking at you Diocletian.
@@ -27,10 +28,10 @@ policies of his successor, which was undoubtedly the "master of Rome".
 
 The author, is a well known philologist and Italian classicist; so going in I
 was expecting a somewhat "heavy" book, steeped in in sources and other literary
-nitpicks.<br> Unexpectedly, except for some more intense passages, the book was
-an easy read; and it does it's best in trying to portrait Caesar as human,
-disentangling him from the **mythical status** that History has forever given
-him.
+nitpicks.<br>
+Unexpectedly, except for some more intense passages, the book was an easy read;
+and it does it's best in trying to portrait Caesar as human, disentangling him
+from the **mythical status** that History has forever given him.
 
 Most of his actions are more easily explained by the circumstances in which they
 arose (the pact with Pompey, striving to stay in power to avoid legal
@@ -40,9 +41,9 @@ enemies.
 
 It is mostly the story of an ambitious man, ambitious to a fault, that deftly
 maneuvered in the twilight of the Republican institutions, by pleading,
-threatening, scheming and politicking his way to the top of the world.<br> The
-changes that his rise to power and inevitable fall are about to bring forth are
-not intentional, but rather the continuation of a process that started well
+threatening, scheming and politicking his way to the top of the world.<br>
+The changes that his rise to power and inevitable fall are about to bring forth
+are not intentional, but rather the continuation of a process that started well
 before his birth and will need all the political acumen of his successor to
 consolidate.
 
